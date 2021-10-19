@@ -9,7 +9,7 @@ List of features needed for the minimum viable product, MVP
 ## [User Stories and Acceptance Criteria](https://github.com/heyarnold23/UltraPlus/wiki/User-Stories-and-Acceptance-Criteria)
 List of user stories for each feature and their respective acceptance criteria
 
-## [Database Schema]()
+## [Database Schema](https://github.com/heyarnold23/UltraPlus/wiki/Database-Schema)
 Schema of the PostgresQL database
 
 ## [WireFrames](https://www.figma.com/file/NUGnweB4YMfydgYeXyvAma/UltraPlus?node-id=0%3A1)

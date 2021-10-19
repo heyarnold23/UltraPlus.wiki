@@ -68,12 +68,6 @@ As a Developer, I want to validate the LogIn/Signup forms being submitted so my 
 
 
 
-
-
-
-
-
-
 ***Logout Functionality Complete***
 **User Story**
 As a Logged In User, I can log out of my account so I can ensure it isn’t used without my permission. 
@@ -102,3 +96,71 @@ As a User, I would like to see at least basic styling on the signup and login fo
 **Acceptance Criteria**
 - [ ] Sign up and Login forms have been styled appropriately. 
 
+
+
+***Creating a profile***
+**User Story**
+As a User, I would like to be able to create a user profile so that I can start watching content and have/manage my own watchlists. 
+**Acceptance Criteria**
+- [ ] After signing up, redirected to a page that asks 'Who's Watching?'. A big plus button will be shown that says 'Add Profile'. 
+- [ ] When button is clicked, redirects to "Choose Avatar" page where they get to choose an avatar. Will be horizontal rows of pictures from various anime and possibly categorized by different series.
+- [ ] In the top right corner will be a fixed position button that says 'Skip' and pressing that will give you a default avatar.
+- [ ] After choosing an avatar or skipping, user gets redirected to the 'Add Profile' page.
+- [ ] Shows a single input text field to enter a profile name with button below to save. 
+- [ ] Also shows chosen avatar next to form with an edit button over it. 
+- [ ] Clicking the edit button will take the user back to the avatar page. 
+- [ ] After filling out the profile name field and clicking save, the user finally gets redirected back to the 'Who's Watching?' page with the new profile shown with avatar and name. 
+
+
+
+***Creating a profile error handling***
+**User Story**
+As a Developer, I want to validate the profile name form being submitted so my users have a good experience when using my application. 
+- [ ] If the form is empty, the form gets rejected. 
+- [ ] A message is displayed to the end user indicating that they must enter a profile name. 
+
+
+***Updating a profile***
+**User Story**
+As a User, I would like to be able to edit a user profile so that I can change the name or avatar to my liking. 
+**Acceptance Criteria**
+- [ ] In the "Who's watching page", an 'EDIT PROFILES' button will be in the upper right corner.
+- [ ] Clicking this button redirects the user to a similar looking page with the main header being "Edit Profiles" and sub header being "Select a profile to edit". The user profile avatars now have an edit button next to them.
+- [ ] Clicking an avatar will redirect you to that profile's edit profile page. 
+- [ ] The edit profile page will show the profile name already displayed in a single input text field ready to be edited. 
+- [ ] The profile's avatar will also be shown with an edit button over it. 
+- [ ] clicking the avatar will take you back to the avatar page to select a new one. 
+- [ ] Selecting one will bring you back to the edit profile page with the new avatar. 
+- [ ] A "DONE" button will be shown in the upper right corner of the page.
+- [ ] Clicking this button will finalize the changes and take them back to the "Who's watching page".
+
+
+
+***Creating a profile error handling***
+**User Story**
+As a Developer, I want to validate the profile name form being submitted so my users have a good experience when using my application. 
+- [ ] If the form is empty, the form gets rejected. 
+- [ ] A message is displayed to the end user indicating that they must enter a profile name. 
+
+
+
+***Deleting a profile***
+**User Story**
+As a User, I would like to be able to delete a user profile so that I can get rid of unused or unwanted ones. 
+**Acceptance Criteria**
+- [ ] In the "Edit Profile" page, there will be a button below the profile name form that says "Delete Profile". 
+- [ ] Clicking this button will trigger a modal to pop up.
+- [ ] This modal will have a header that says "Delete [username]'s profile?" The sub-header text will say "Profile watchlist will also be deleted. There is no way to undo this." 
+- [ ] There will be two buttons saying CANCEL and DELETE. 
+- [ ] Clicking CANCEL will take the user back to the edit profile page. 
+- [ ] Clicking DELETE will delete the profile and take the user back to the "Who's Watching?" page with the other user profiles.
+
+
+
+***Creating a Watchlist***
+**User Story**
+As a User, I would like to be able to create a watchlist so that I can start watching content and have/manage my own watchlists. 
+**Acceptance Criteria**
+- [ ] While logged in, users will see a "Watchlist" header on the navbar. 
+- [ ] Clicking this will bring users to the watchlist page.
+- [ ] The watchlist page will have a 

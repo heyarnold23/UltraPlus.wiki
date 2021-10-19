@@ -136,7 +136,7 @@ As a User, I would like to be able to edit a user profile so that I can change t
 
 
 
-***Creating a profile error handling***
+***Updating a profile error handling***
 **User Story**
 As a Developer, I want to validate the profile name form being submitted so my users have a good experience when using my application. 
 - [ ] If the form is empty, the form gets rejected. 
@@ -161,6 +161,51 @@ As a User, I would like to be able to delete a user profile so that I can get ri
 **User Story**
 As a User, I would like to be able to create a watchlist so that I can start watching content and have/manage my own watchlists. 
 **Acceptance Criteria**
-- [ ] While logged in, users will see a "Watchlist" header on the navbar. 
+- [ ] While logged in, users will see a "Watchlist" link on the navbar. 
 - [ ] Clicking this will bring users to the watchlist page.
-- [ ] The watchlist page will have a 
+- [ ] The watchlist page will have a big plus button that says "Add a watchlist". 
+- [ ] Clicking the button will open a modal with a form that says "Name your watchlist" with a single input text field and a CANCEL and SAVE button below it. 
+- [ ] Clicking Cancel will take the user back to the watchlist page
+- [ ] Filling out the form and saving will take the user back to the create a watchlist page with the new watchlist there.
+- [ ] Users will then be able to add to their watchlist via a button on a show's details page. 
+
+
+
+***Creating a watchlist error handling***
+**User Story**
+As a Developer, I want to validate the watchlist name form being submitted so my users have a good experience when using my application. 
+- [ ] If the form is empty, the form gets rejected. 
+- [ ] A message is displayed to the end user indicating that they must enter a profile name. 
+
+
+
+***Updating a watchlist***
+**User Story**
+As a User, I would like to be able to edit a watchlist so that I can change the content in the watchlist or the name of the list to my liking whenever I want. 
+**Acceptance Criteria**
+- [ ] Clicking on a watchlist will redirect the users to that watchlist page with the shows they've added to it.
+- [ ] In the upper right corner of the modal is a button that says 'edit'.
+- [ ] This will bring up the same modal/page with the name being shown in an editable single input text field, and the shows in the list being shown with an "x" or "delete" button (undecided still) below each one.
+- [ ] Clicking the "x" or "delete" button will take the show off of the watchlist.
+- [ ] In the upper right corner will be two buttons that say "DELETE" and "DONE".
+- [ ] Clicking "DONE" will finalize the changes and bring the user back to the same watchlist page.
+
+
+
+***Updating a watchlist error handling***
+**User Story**
+As a Developer, I want to validate the watchlist name form being submitted so my users have a good experience when using my application. 
+- [ ] If the form is empty, the form gets rejected. 
+- [ ] A message is displayed to the end user indicating that they must enter a profile name. 
+
+
+
+***Deleting a watchlist***
+**User Story**
+As a User, I would like to be able to delete a watchlist so that I can get rid of unused or unwanted ones. 
+**Acceptance Criteria**
+- [ ] Continuing from the Updating a watchlist section, when users click "DELETE" a modal will pop up.
+- [ ] This modal will have a header that says "Delete this watchlist?"
+- [ ] There will be two buttons below it reading CANCEL and DELETE. 
+- [ ] Clicking CANCEL will take the user back to the edit watchlist page. 
+- [ ] Clicking DELETE will delete the watchlist and take the user back to the main watchlist page.

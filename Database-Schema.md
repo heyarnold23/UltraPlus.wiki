@@ -1,1 +1,1 @@
-![](<a href="https://ibb.co/r32C394"><img src="https://i.ibb.co/sC90C7y/Ultra-Plus.png" alt="Ultra-Plus" border="0"></a>)
+(<a href="https://ibb.co/r32C394"><img src="https://i.ibb.co/sC90C7y/Ultra-Plus.png" alt="Ultra-Plus" border="0"></a>)

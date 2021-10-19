@@ -11,3 +11,6 @@ List of user stories for each feature and their respective acceptance criteria
 
 ## [Database Schema]()
 Schema of the PostgresQL database
+
+## [WireFrames]
+https://www.figma.com/file/NUGnweB4YMfydgYeXyvAma/UltraPlus?node-id=0%3A1
